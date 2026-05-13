@@ -1,0 +1,38 @@
+/* .addmin{
+    display: flex;
+}
+@media(max-width:800px){
+    .addmin{
+        flex-direction: column;
+        
+    }
+} */
+.admin {
+    display: flex;
+    min-height: 100vh;
+}
+
+.admin-main-content {
+    flex: 1;
+    padding: 20px;
+    margin-left: 250px; /* Same as sidebar width */
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+/* Mobile Responsive Styles */
+@media(max-width:800px){
+    .admin {
+        flex-direction: column; /* Stack sidebar and content vertically */
+    }
+    
+    .admin-main-content {
+        margin-left: 0; /* Remove sidebar margin on mobile */
+        padding: 20px;
+        padding-top: 20px;
+        width: 100%;
+    }
+}

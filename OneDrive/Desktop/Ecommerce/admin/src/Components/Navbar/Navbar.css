@@ -1,0 +1,42 @@
+/* .navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15pc 60pc;
+    box-shadow: 0 1px 3px -2px #000;
+    margin-bottom: 1px;
+    background: white;
+} */
+ .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 60px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    background: white;
+    height: 90px; /* Even taller navbar */
+}
+/* .nav-logo{
+    width: 300px;
+    height: 150px;
+} */
+ .nav-logo {
+    height: 50px;
+    width: 150px; /* Fixed width for logo */
+    object-fit: cover; /* This will crop the image to fit */
+    object-position: center; /* Focus on center of image */
+}
+.nav-profile{
+    width: 75px;
+}
+@media(max-width:800px){
+    .navbar{
+        padding: 15px 30px;
+    }
+    .nav-logo{
+        width: 150px;
+    }
+    .nav-profile{
+        width: 60px;
+    }
+}
